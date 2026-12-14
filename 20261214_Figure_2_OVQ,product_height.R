@@ -2,17 +2,16 @@
 # Figure 2: Overall visual quality and relative product height
 # =============================================================================
 #
-# Description:
-# Changes in overall visual quality (OVQ) and relative product height
+# This script generates Figure 2, showing changes in overall visual quality (OVQ) and relative product height
 # during storage for single-component and mixed products.
 #
-# Dashed lines represent theoretical additive OVQ values calculated
-# as weighted averages of the corresponding single components.
+# The script calculates treatment means, standard deviations,
+# and theoretical additive behavior based on weighted
+# averages of individually stored components.
 #
-# Output: Combined OVQ and relative product height figure
+# Required input: Experimental Excel datasets.
+# The datasets are not included in this repository.
 # =============================================================================
-
-
 library(patchwork)
 library(ggplot2)
 library(dplyr)
