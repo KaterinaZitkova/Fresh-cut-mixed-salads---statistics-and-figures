@@ -42,11 +42,11 @@ df_long <- df %>%
   pivot_longer(
     cols = c(
       L100,
-      BP100,
+      P100,
       T100,
-      L50BP50,
-      L50T50,
-      L50BP25T25
+      L50_P50,
+      L50_T50,
+      L50_P25_T25
     ),
     names_to = "Product",
     values_to = "o2"
@@ -58,11 +58,11 @@ df_long$Product <- factor(
   df_long$Product,
   levels = c(
     "L100",
-    "BP100",
+    "P100",
     "T100",
-    "L50BP50",
-    "L50T50",
-    "L50BP25T25"
+    "L50_P50",
+    "L50_T50",
+    "L50_P25_T25"
   )
 )
 
